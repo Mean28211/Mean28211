@@ -1,5 +1,5 @@
 # 💫 About Me:
-🇩🇪 Deutsch<br>	•	👋 Hi, ich bin Felix<br>	•	🎂 17 Jahre alt<br>	•	🇩🇪 Komme aus Deutschland<br>	•	🎓 Ausbildung zum Technischen Dokumentationsassistenten<br>	•	🚑 Mitglied einer Rettungsorganisation<br>	•	💻 Lerne eigenständig Webdesign & Webentwicklung<br>	•	🚀 Offen für neue Kontakte und spannende Projekte<br><br>⸻<br><br>🇬🇧 English<br>	•	👋 Hi, I’m Felix<br>	•	🎂 17 years old<br>	•	🇩🇪 From Germany<br>	•	🎓 Training as a Technical Documentation Assistant<br>	•	🚑 Member of a rescue organization<br>	•	💻 Currently learning web design & web development<br>	•	🚀 Open to new connections and exciting projects
+🇩🇪 Deutsch<br>	•	👋 Hi, ich bin Felix<br>	•	🎂 18 Jahre alt<br>	•	🇩🇪 Komme aus Deutschland<br>	•	🎓 Ausbildung zum Technischen Dokumentationsassistenten<br>	•	🚑 Mitglied einer Rettungsorganisation<br>	•	💻 Lerne eigenständig Webdesign & Webentwicklung<br>	•	🚀 Offen für neue Kontakte und spannende Projekte<br><br>⸻<br><br>🇬🇧 English<br>	•	👋 Hi, I’m Felix<br>	•	🎂 17 years old<br>	•	🇩🇪 From Germany<br>	•	🎓 Training as a Technical Documentation Assistant<br>	•	🚑 Member of a rescue organization<br>	•	💻 Currently learning web design & web development<br>	•	🚀 Open to new connections and exciting projects
 
 
 ## 🌐 Socials:
